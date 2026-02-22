@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validate</title>
+  </head>
+  <body>
+    <main>
+      <section class="section_contact">
+        <div class="container_large">
+          <div class="padding_global">
+            <div class="form_component">
+              <div class="title-top">
+                <p class="tag">Tell us about your project</p>
+                <h1>GET IN TOUCH</h1>
+              </div>
+            </div>
+            <div class="form-block">
+              <form novalidate action="" method="POST">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input
+                    type="text"
+                    name="first_name"
+                    class="input"
+                    id="fName"
+                    required
+                  />
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input
+                    type="text"
+                    name="last_name"
+                    class="input"
+                    id="lName"
+                  />
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-group span-all">
+                  <label for="email">Company Email</label>
+                  <input
+                    type="email"
+                    name="company_email"
+                    class="input"
+                    data-error="Please enter a Valid email address"
+                    id="email"
+                    required
+                  />
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="tel"> Phone Number</label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    class="input phone-input"
+                    placeholder="+1 801 234 5678"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    id="tel"
+                    data-error="Please enter a valid phone number"
+                  />
+
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="company">Company</label>
+
+                  <input
+                    type="text"
+                    name="company"
+                    class="input"
+                    id="company"
+                  />
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+
+                <fieldset class="span-all">
+                  <legend>Project Type</legend>
+
+                  <div class="form-group">
+                    <input
+                      type="radio"
+                      id="motion"
+                      name="project"
+                      value="Motion Graphics"
+                      required
+                    />
+                    <label for="motion">Motion Graphics</label>
+                  </div>
+
+                  <div class="form-group">
+                    <input
+                      type="radio"
+                      id="video"
+                      name="project"
+                      value="Video Editing"
+                      required
+                    />
+                    <label for="video">Video Editing</label>
+                  </div>
+                  <span class="error-message" aria-live="polite"></span>
+                </fieldset>
+
+                <div class="form-group span-all">
+                  <label for="message">Message</label>
+                  <textarea
+                    name="textarea"
+                    id="message"
+                    data-error="Please tell me about your project"
+                    class="input"
+                    placeholder="Enter a message"
+                    required
+                  ></textarea>
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-group span-all">
+                  <input
+                    type="checkbox"
+                    name="consent"
+                    data-error="Please consent to being messaged"
+                    id="consent"
+                    required
+                  />
+                  <label for="consent">I consent to being contacted</label>
+                  <span class="error-message" aria-live="polite"></span>
+                </div>
+
+                <div class="input-submit">
+                  <button type="submit" class="button-submit button">
+                    <span class="text text-primary">Submit</span>
+                  </button>
+                </div>
+
+                <!--  <div class="form-success">
+                    Thanks for reaching out. I’ll get back to you within 24 hours.
+                  </div> -->
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

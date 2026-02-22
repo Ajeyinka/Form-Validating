@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Two</title>
+    <link rel="stylesheet" href="form2.css" />
+    <script src="form2.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="">
+        <div class="container_large">
+          <div class="padding_global">
+            <div class="contact-top">
+              <h1>Ready to start <span class="span">something great?</span></h1>
+              <p>
+                I’ll love to hear about your project and see how we can help
+                bring it to life. Let's create something amazing together.
+              </p>
+            </div>
+            <div class="text-loop">
+              <span>
+                Available for projects • Open to collaborate • Let’s work
+                together
+              </span>
+              <span>
+                Available for projects • Open to collaborate • Let’s work
+                together
+              </span>
+              <span>
+                Available for projects • Open to collaborate • Let’s work
+                together
+              </span>
+            </div>
+
+            <div class="form-block">
+              <div class="left-details">
+                <div class="titles">
+                  <div class="tagged">GET IN TOUCH</div>
+                  <h3>Have a project in mind? Let's make it happen.</h3>
+                </div>
+                <div class="titles">
+                  <div class="tagged">EMAIL</div>
+                  <h4>
+                    <a href="mailto:designerolayinka@gmail.com"
+                      >Ajeyinka12@gmail.com</a
+                    >
+                  </h4>
+                </div>
+                <div class="titles">
+                  <div class="tagged">PHONE</div>
+                  <h4>+1 (303) 522-9101</h4>
+                </div>
+              </div>
+              <form
+                action="https://formspree.io/f/mreagbkp"
+                method="POST"
+                id="myform"
+              >
+                <fieldset>
+                  <label for="name">
+                    01 - YOUR NAME
+                    <input
+                      type="text"
+                      name="name"
+                      class="input"
+                      id="name"
+                      placeholder="JOHN DOE"
+                    />
+                  </label>
+                </fieldset>
+                <fieldset class="col-one">
+                  <label for="email">
+                    02 - YOUR EMAIL*
+                    <input
+                      type="email"
+                      name="email"
+                      class="input"
+                      id="email"
+                      placeholder="JOHN@EXAMPLE.COM"
+                    />
+                  </label>
+                </fieldset>
+                <fieldset>
+                  <label>
+                    03 - Your Number
+
+                    <input
+                      type="tel"
+                      name="phone"
+                      id="phone"
+                      class="input phone-input"
+                      placeholder="+1 801 234 5678"
+                      inputmode="tel"
+                      autocomplete="tel"
+                    />
+                  </label>
+                </fieldset>
+
+                <fieldset class="col-one">
+                  <label for="textarea">
+                    04 — Tell me about your project*
+                    <textarea
+                      name="textarea"
+                      id="textarea"
+                      class="input"
+                      placeholder="I need help with"
+                    ></textarea>
+                  </label>
+                </fieldset>
+                <div id="messagebox">
+                  <p>Please Fix These Errors</p>
+                  <ul></ul>
+                </div>
+                <div>
+                  <button type="submit" class="button anime">
+                    <span>Send Message</span>
+                  </button>
+                </div>
+                <div class="form-success">
+                  Thanks for reaching out. I’ll get back to you within 24 hours.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
